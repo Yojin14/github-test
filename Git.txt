@@ -5,5 +5,5 @@ git add *
 git commit -m "first commit"
 git push -u origin main
 
-git branch Fhel #Make sure nga naa ka saimong assigned branch.
+git branch Fhel #Make sure nga naa ka saimong assigned.
 git checkout Fhel
