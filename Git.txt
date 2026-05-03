@@ -1,0 +1,9 @@
+git init
+git remote add origin https://github.com/Yojin14/github-test.git
+git branch -M main
+git add *
+git commit -m "first commit"
+git push -u origin main
+
+git branch Fhel #Make sure nga naa ka saimong assigned branch.
+git checkout Fhel
